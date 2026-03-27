@@ -9,6 +9,6 @@ terraform {
   backend "s3" {
     bucket = "zap-tfstate-bucket"
     key = "zap-terraform.tfstate"
-    region = var.aws_region
+    region = "sa-east-1"
   }
 }
