@@ -12,8 +12,13 @@ data "aws_ami" "al2023_latest" {
     owners = ["amazon"]
 }
 
+output "aws_latest_ami" {
+  description = "The most recent aws al2023 ami id"
+  value = data.aws_ami.al2023_latest.id
+}
+
 resource "aws_instance" "web" {
-  ami = data.aws_ami.al2023_latest
+  ami = data.aws_ami.al2023_latest.id
   instance_type = "t2.micro" 
 
   tags = {
