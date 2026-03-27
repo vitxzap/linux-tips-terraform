@@ -2,9 +2,12 @@
 
 Learning about terraform on linux tips essentials course. Just having fun with it
 
-Remember to inject the `AWS_ACCESS_KEY_ID` and the `AWS_SECRET_ACCESS_KEY` through
+Remember to set the `AWS_ACCESS_KEY_ID` and the `AWS_SECRET_ACCESS_KEY` at the `.env` file
+
+Use
 
 ```sh
-export AWS_ACCESS_KEY_ID=
-export AWS_SECRET_ACCESS_KEY=
+docker compose run terraform
 ```
+
+To run the terraform container 
